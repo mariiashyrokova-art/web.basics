@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя перша HTML-форма</title>
+</head>
+<body>
+    <h1>Моя перша HTML-форма</h1>
+    <form action="https://httpbin.org/get" method="get">
+        <p>
+            <label for="user-name">Ім'я:</label>
+            <input type="text" id="user-name" name="name">
+        </p>
+        <p>
+            <label for="user-bd">Дата народження:</label>
+            <input type="date" id="user-bd" name="bd">
+        </p>
+        <p>
+            <label>
+                Імейл:
+                <input type="email" name="email">
+            </label>
+        </p>
+        <p>
+            <label>
+                Повідомлення:
+                <textarea name="message" rows="3" cols="25"></textarea>
+            </label>
+        </p>
+        <p>
+            <strong>Ваші улюблені напої?</strong><br>
+            <label><input type="checkbox" name="drinks" value="coffee"> Кава</label><br>
+            <label><input type="checkbox" name="drinks" value="tea"> Чай</label><br>
+            <label><input type="checkbox" name="drinks" value="juice"> Сік</label><br>
+            <label><input type="checkbox" name="drinks" value="water"> Вода</label>
+        </p>
+        <p>
+            <strong>Моя національність:</strong><br>
+            <label><input type="radio" name="nationality" value="ukrainian"> Українець / Українка</label><br>
+            <label><input type="radio" name="nationality" value="polish"> Поляк / Полька</label><br>
+            <label><input type="radio" name="nationality" value="other"> Інша</label>
+        </p>
+        <p>
+            <button type="submit">Надіслати</button>
+            <button type="reset">Очистити</button>
+        </p>
+    </form>
+    <picture>
+    <source media="(max-width: 467px)" srcset="https://dummyimage.com/300x500/d90b5d/fff">
+    <img src="https://dummyimage.com/1000x400/d90b5d/fcfcfc" alt="Адаптивне зображення">
+    </picture>
+</body>
+</html>
